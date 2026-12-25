@@ -1,0 +1,28 @@
+# Environment dan kredensial
+.env
+.env.*
+!.env.example
+
+# Sesi WhatsApp
+auth/
+**/auth/
+
+# Dependencies
+node_modules/
+
+# Backup dan database
+backup/
+*.sql
+!database/
+!database/*.sql
+*.ibd
+*.frm
+*.log
+
+# File sementara
+*.backup
+*.backup*
+*.tmp
+
+# File pengujian lokal yang berisi identitas
+test-*.js
